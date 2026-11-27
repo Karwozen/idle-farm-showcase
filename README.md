@@ -1,6 +1,12 @@
-# Idle Farm
+# Idle Farm | RPG de expedições no navegador
 
-Idle Farm é um RPG de fantasia baseado em tibia, jogável no navegador. A proposta é preparar um personagem, escolher uma expedição e acompanhar a caçada automática. A versão atual é uma demonstração em desenvolvimento.
+Idle Farm é um RPG de fantasia inspirado em Tibia, jogável no navegador. A proposta é preparar um personagem, escolher uma expedição e acompanhar a caçada automática. A versão atual é uma demonstração em desenvolvimento.
+
+**Estado do projeto** — Demonstração em desenvolvimento, com acesso ao jogo por convite. Este repositório apresenta a experiência e a arquitetura para quem quer conhecer o projeto.
+
+## Da preparação à volta para a cidade
+
+O jogador escolhe uma classe, prepara o personagem e define onde caçar. Durante a expedição, o servidor executa a caçada automática enquanto o cliente mostra o progresso. Ao voltar à cidade, o jogador pode ajustar a dificuldade e preparar a próxima saída.
 
 ## Como se joga
 
